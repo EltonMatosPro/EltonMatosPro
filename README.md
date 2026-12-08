@@ -26,9 +26,9 @@ Resultado medido: o registro de uma inspeção caiu de cerca de 20 minutos para 
 
 **Ferramentas de inspeção de pintura**
 
-- [CalcPaintPro](https://github.com/EltonMatosPro/CalcPaintPro) — cálculo de tinta
-- [PontoDeOrvalho](https://github.com/EltonMatosPro/PontoDeOrvalho) — condição ambiental: aprova ou reprova a pintura e diz por quê
-- [CalculadoraPropor-o](https://github.com/EltonMatosPro/CalculadoraPropor-o) — proporção de mistura de tinta bicomponente
+[Kit do Inspetor de Pintura](https://github.com/EltonMatosPro/kit-inspetor-pintura) · [abrir no navegador](https://eltonmatospro.github.io/kit-inspetor-pintura/)
+
+Liberação ambiental pelo ponto de orvalho, espessura úmida e seca, mistura bicomponente, rendimento e consumo de tinta. JavaScript puro, contas testadas e CI no GitHub Actions.
 
 ---
 
